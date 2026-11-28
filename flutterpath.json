@@ -60,6 +60,105 @@
           "bundle_m",
           "bundle_l"
         ]
+      },
+      {
+        "id": "christmas",
+        "from": "11-25",
+        "to": "01-07",
+        "priority": 10,
+        "name": {
+          "en": "Winter Festival",
+          "tr": "Kış Festivali",
+          "de": "Winterfest",
+          "es": "Festival de invierno",
+          "fr": "Festival d'hiver",
+          "id": "Festival Musim Dingin",
+          "it": "Festival d'inverno",
+          "ja": "ウィンターフェスティバル",
+          "ko": "겨울 축제",
+          "pt": "Festival de Inverno",
+          "ru": "Зимний фестиваль",
+          "zh-Hans": "冬季庆典",
+          "zh-Hant": "冬季慶典"
+        },
+        "phases": [
+          {
+            "from": "12-31",
+            "to": "01-01",
+            "home": {
+              "particles": {
+                "kind": "sparkle",
+                "colors": [
+                  "FFD700",
+                  "FFF3B0",
+                  "FF6B6B",
+                  "7FDBFF"
+                ],
+                "rate": 12,
+                "speed": 60,
+                "size": [
+                  14,
+                  34
+                ],
+                "sway": 20,
+                "rise": true
+              }
+            },
+            "level": {
+              "particles": {
+                "kind": "sparkle",
+                "colors": [
+                  "FFD700",
+                  "FFF3B0"
+                ],
+                "rate": 4,
+                "speed": 50,
+                "size": [
+                  8,
+                  18
+                ],
+                "sway": 15,
+                "rise": true
+              }
+            }
+          }
+        ],
+        "minVersion": "1.0.3",
+        "prefetchDays": 10,
+        "badge": false,
+        "art": {
+          "logo": "flutterpath/seasons/christmas/logo_v2.png",
+          "logo_topper": "flutterpath/seasons/christmas/logo_topper_v2.png",
+          "play_button": "flutterpath/seasons/christmas/play_button_v2.png",
+          "caterpillar_hat": "flutterpath/seasons/christmas/caterpillar_hat.png"
+        },
+        "home": {
+          "particles": {
+            "kind": "snow",
+            "colors": [
+              "FFFFFF",
+              "E8F6FF"
+            ],
+            "rate": 14,
+            "speed": 58,
+            "size": [
+              13,
+              32
+            ],
+            "sway": 30
+          }
+        },
+        "layout": {
+          "logo": {
+            "x": 0.06,
+            "y": 0.05,
+            "w": 0.3,
+            "maxH": 1.2,
+            "sway": 5
+          },
+          "hatRot": -16,
+          "hatScale": 1.0
+        }
       }
     ]
   }
