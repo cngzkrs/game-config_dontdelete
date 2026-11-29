@@ -62,6 +62,315 @@
           "coins_m",
           "coins_l"
         ]
+      },
+      {
+        "id": "christmas",
+        "from": "11-25",
+        "to": "01-15",
+        "prefetchDays": 10,
+        "badge": true,
+        "keepItems": true,
+        "name": {
+          "en": "Winter Festival",
+          "tr": "Kış Festivali",
+          "de": "Winterfest",
+          "es": "Festival de invierno",
+          "fr": "Festival d'hiver",
+          "id": "Festival Musim Dingin",
+          "it": "Festival d'inverno",
+          "ja": "ウィンターフェスティバル",
+          "ko": "겨울 축제",
+          "pt": "Festival de Inverno",
+          "ru": "Зимний фестиваль",
+          "zh-Hans": "冬季庆典",
+          "zh-Hant": "冬季慶典"
+        },
+        "items": [
+          "theme:christmas",
+          "laser:festive",
+          "outfit:santa",
+          "basket:candy"
+        ],
+        "itemNames": {
+          "laser:festive": {
+            "en": "Festive lights",
+            "tr": "Yılbaşı ışıkları",
+            "de": "Festliche Lichter",
+            "es": "Luces festivas",
+            "fr": "Lumières de fête",
+            "id": "Lampu perayaan",
+            "it": "Luci di festa",
+            "ja": "お祝いライト",
+            "ko": "축제 조명",
+            "pt": "Luzes festivas",
+            "ru": "Праздничные огни",
+            "zh-Hans": "节日彩灯",
+            "zh-Hant": "節日彩燈"
+          },
+          "outfit:santa": {
+            "en": "Santa hat",
+            "tr": "Noel Baba şapkası",
+            "de": "Weihnachtsmütze",
+            "es": "Gorro de Papá Noel",
+            "fr": "Bonnet de père Noël",
+            "id": "Topi Sinterklas",
+            "it": "Cappello di Babbo Natale",
+            "ja": "サンタ帽",
+            "ko": "산타 모자",
+            "pt": "Gorro de Papai Noel",
+            "ru": "Шапка Деда Мороза",
+            "zh-Hans": "圣诞帽",
+            "zh-Hant": "聖誕帽"
+          },
+          "basket:candy": {
+            "en": "Candy Cane Basket",
+            "tr": "Şeker Çubuğu Sepeti",
+            "de": "Zuckerstangen-Korb",
+            "es": "Cesta de bastón de caramelo",
+            "fr": "Panier sucre d'orge",
+            "it": "Cestino bastoncino di zucchero",
+            "pt": "Cesta bengala doce",
+            "ru": "Корзина-леденец",
+            "ja": "キャンディケインのかご",
+            "ko": "캔디케인 바구니",
+            "zh-Hans": "拐杖糖篮子",
+            "zh-Hant": "拐杖糖籃子",
+            "id": "Keranjang Permen Tongkat"
+          }
+        },
+        "art": {
+          "banner": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/christmas/banner.jpg?v=2",
+          "card": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/christmas/card.jpg?v=2",
+          "lane": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/christmas/lane.jpg?v=2",
+          "outfit_santa": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/christmas/santa.png?v=2",
+          "rail": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/christmas/rail.jpg",
+          "basket_candy": "capsulepop/seasons/christmas/basket_candy.png",
+          "basket_candy_front": "capsulepop/seasons/christmas/basket_candy_front.png"
+        },
+        "look": {
+          "side": "DCEBF5",
+          "rail": "D9262E",
+          "railTop": "FFFFFF",
+          "ambient": "Sprinkles",
+          "a1": "FFFFFF",
+          "a2": "E8F6FF",
+          "tint": 0.9,
+          "balloons": false,
+          "props": [
+            "SnowPine",
+            "Gift",
+            "Snowman",
+            "CandyCane",
+            "SnowPine",
+            "Gift"
+          ]
+        },
+        "lasers": {
+          "festive": {
+            "colors": [
+              "EB1F29",
+              "1FBF52",
+              "FFD14D"
+            ],
+            "scale": 0.6,
+            "speed": 1.5
+          }
+        },
+        "outfits": {
+          "santa": [
+            186,
+            -138,
+            350,
+            240
+          ]
+        },
+        "banner": {
+          "fill": "8A1020",
+          "pill": "1E8F4E",
+          "pillLine": "0B4A26",
+          "sky": "6B0A17",
+          "clock": "C4142B",
+          "time": "8A0F1C",
+          "hat": "outfit:santa"
+        },
+        "decor": [
+          {
+            "art": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/christmas/decor_pine.png",
+            "scale": 2.8,
+            "motion": "sway",
+            "weight": 3
+          },
+          {
+            "art": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/christmas/decor_snowman.png",
+            "scale": 2.2,
+            "motion": "hop",
+            "weight": 2
+          },
+          {
+            "art": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/christmas/decor_presents.png",
+            "scale": 1.7,
+            "motion": "hop",
+            "weight": 2
+          },
+          {
+            "art": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/christmas/decor_bush.png",
+            "scale": 1.4,
+            "motion": "sway",
+            "weight": 2
+          },
+          {
+            "art": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/christmas/decor_candycane.png",
+            "scale": 2.0,
+            "motion": "sway",
+            "weight": 1,
+            "where": "side"
+          },
+          {
+            "art": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/christmas/decor_lantern.png",
+            "scale": 2.4,
+            "motion": "still",
+            "weight": 1,
+            "where": "side"
+          },
+          {
+            "art": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/christmas/decor_reindeer.png",
+            "scale": 2.0,
+            "motion": "hop",
+            "weight": 2
+          },
+          {
+            "art": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/christmas/decor_gingerbread.png",
+            "scale": 2.4,
+            "motion": "still",
+            "weight": 2
+          },
+          {
+            "art": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/christmas/decor_sleigh.png",
+            "scale": 2.2,
+            "motion": "float",
+            "weight": 1
+          },
+          {
+            "art": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/christmas/decor_bigtree.png",
+            "scale": 3.0,
+            "motion": "sway",
+            "weight": 2
+          },
+          {
+            "art": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/christmas/decor_snowpile.png",
+            "scale": 1.8,
+            "motion": "hop",
+            "weight": 2
+          },
+          {
+            "art": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/christmas/decor_arch.png",
+            "scale": 2.6,
+            "motion": "still",
+            "weight": 1,
+            "where": "side"
+          }
+        ],
+        "home": {
+          "background": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/christmas/home.jpg",
+          "disc": [
+            0.5,
+            0.57,
+            0.341
+          ],
+          "particles": {
+            "kind": "snow",
+            "colors": [
+              "FFFFFF",
+              "E8F6FF"
+            ],
+            "rate": 9,
+            "speed": 70,
+            "size": [
+              10,
+              26
+            ],
+            "sway": 25
+          }
+        },
+        "level": {
+          "particles": {
+            "kind": "snow",
+            "colors": [
+              "FFFFFF",
+              "E8F6FF"
+            ],
+            "rate": 4,
+            "speed": 55,
+            "size": [
+              7,
+              16
+            ],
+            "sway": 18
+          },
+          "decorCount": 26,
+          "decorScale": 1.2
+        },
+        "priority": 10,
+        "phases": [
+          {
+            "from": "12-31",
+            "to": "01-01",
+            "home": {
+              "particles": {
+                "kind": "sparkle",
+                "colors": [
+                  "FFD700",
+                  "FFF3B0",
+                  "FF6B6B",
+                  "7FDBFF"
+                ],
+                "rate": 12,
+                "speed": 60,
+                "size": [
+                  14,
+                  34
+                ],
+                "sway": 20,
+                "rise": true
+              }
+            },
+            "level": {
+              "particles": {
+                "kind": "sparkle",
+                "colors": [
+                  "FFD700",
+                  "FFF3B0"
+                ],
+                "rate": 4,
+                "speed": 50,
+                "size": [
+                  8,
+                  18
+                ],
+                "sway": 15,
+                "rise": true
+              }
+            }
+          }
+        ],
+        "linkItems": true,
+        "baskets": {
+          "candy": {
+            "aspect": 0.8438,
+            "opening": [
+              0.5,
+              0.19,
+              0.437,
+              0.145
+            ],
+            "rim": [
+              0.5,
+              0.19,
+              0.49,
+              0.18
+            ]
+          }
+        }
       }
     ]
   }
