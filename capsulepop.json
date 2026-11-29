@@ -66,7 +66,7 @@
       {
         "id": "christmas",
         "from": "11-25",
-        "to": "01-15",
+        "to": "12-15",
         "prefetchDays": 10,
         "badge": true,
         "keepItems": true,
@@ -371,6 +371,305 @@
             ]
           }
         }
+      },
+      {
+        "id": "newyear",
+        "from": "12-16",
+        "to": "01-15",
+        "prefetchDays": 10,
+        "badge": true,
+        "keepItems": true,
+        "name": {
+          "en": "New Year Festival",
+          "tr": "Yeni Yıl Festivali",
+          "de": "Neujahrsfest",
+          "es": "Festival de Año Nuevo",
+          "fr": "Fête du Nouvel An",
+          "id": "Festival Tahun Baru",
+          "it": "Festa di Capodanno",
+          "ja": "ニューイヤーフェス",
+          "ko": "새해 축제",
+          "pt": "Festival de Ano-Novo",
+          "ru": "Новогодний фестиваль",
+          "zh-Hans": "新年庆典",
+          "zh-Hant": "新年慶典"
+        },
+        "items": [
+          "theme:newyear",
+          "laser:fireworks",
+          "outfit:partyhat",
+          "basket:gold"
+        ],
+        "itemNames": {
+          "laser:fireworks": {
+            "en": "Fireworks",
+            "tr": "Havai fişek",
+            "de": "Feuerwerk",
+            "es": "Fuegos artificiales",
+            "fr": "Feux d'artifice",
+            "id": "Kembang api",
+            "it": "Fuochi d'artificio",
+            "ja": "花火",
+            "ko": "불꽃놀이",
+            "pt": "Fogos de artifício",
+            "ru": "Фейерверк",
+            "zh-Hans": "烟花",
+            "zh-Hant": "煙花"
+          },
+          "outfit:partyhat": {
+            "en": "Golden party hat",
+            "tr": "Altın parti şapkası",
+            "de": "Goldener Partyhut",
+            "es": "Gorro de fiesta dorado",
+            "fr": "Chapeau de fête doré",
+            "id": "Topi pesta emas",
+            "it": "Cappellino d'oro",
+            "ja": "金のパーティー帽",
+            "ko": "황금 파티 모자",
+            "pt": "Chapéu de festa dourado",
+            "ru": "Золотой колпак",
+            "zh-Hans": "金色派对帽",
+            "zh-Hant": "金色派對帽"
+          },
+          "basket:gold": {
+            "en": "Golden Star Basket",
+            "tr": "Altın Yıldız Sepeti",
+            "de": "Goldener Sternkorb",
+            "es": "Cesta de estrellas dorada",
+            "fr": "Panier étoilé doré",
+            "id": "Keranjang Bintang Emas",
+            "it": "Cestino stellato d'oro",
+            "ja": "金の星のかご",
+            "ko": "황금 별 바구니",
+            "pt": "Cesta de estrelas dourada",
+            "ru": "Золотая звёздная корзина",
+            "zh-Hans": "金星篮子",
+            "zh-Hant": "金星籃子"
+          }
+        },
+        "art": {
+          "banner": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/newyear/banner.jpg",
+          "card": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/newyear/card.jpg",
+          "lane": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/newyear/lane.jpg",
+          "outfit_partyhat": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/newyear/hat_party.png",
+          "rail": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/newyear/rail.jpg",
+          "basket_gold": "capsulepop/seasons/newyear/basket_gold.png",
+          "basket_gold_front": "capsulepop/seasons/newyear/basket_gold_front.png"
+        },
+        "look": {
+          "side": "1C2B5A",
+          "rail": "D4AF37",
+          "railTop": "E8EEF7",
+          "ambient": "Sprinkles",
+          "a1": "FFD700",
+          "a2": "E8EEF7",
+          "tint": 0.85,
+          "balloons": false,
+          "props": [
+            "SnowPine",
+            "Gift",
+            "Snowman",
+            "CandyCane",
+            "SnowPine",
+            "Gift"
+          ]
+        },
+        "lasers": {
+          "fireworks": {
+            "colors": [
+              "FFD700",
+              "E8EEF7",
+              "4F7DFF"
+            ],
+            "scale": 0.6,
+            "speed": 1.6
+          }
+        },
+        "outfits": {
+          "partyhat": [
+            186,
+            -138,
+            350,
+            240
+          ]
+        },
+        "banner": {
+          "fill": "16224F",
+          "pill": "C9A227",
+          "pillLine": "6B5410",
+          "sky": "0E1638",
+          "clock": "D4AF37",
+          "time": "16224F",
+          "hat": "outfit:partyhat"
+        },
+        "decor": [
+          {
+            "art": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/newyear/decor_bigtree_lights.png",
+            "scale": 3.0,
+            "motion": "sway",
+            "weight": 3
+          },
+          {
+            "art": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/newyear/decor_snowman_party.png",
+            "scale": 2.2,
+            "motion": "hop",
+            "weight": 2
+          },
+          {
+            "art": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/newyear/decor_giftgold.png",
+            "scale": 1.7,
+            "motion": "hop",
+            "weight": 2
+          },
+          {
+            "art": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/newyear/decor_lanterns.png",
+            "scale": 2.4,
+            "motion": "still",
+            "weight": 1
+          },
+          {
+            "art": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/newyear/decor_confetti.png",
+            "scale": 1.8,
+            "motion": "float",
+            "weight": 1
+          },
+          {
+            "art": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/newyear/decor_stars.png",
+            "scale": 2.0,
+            "motion": "sway",
+            "weight": 2
+          },
+          {
+            "art": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/newyear/decor_bell.png",
+            "scale": 1.8,
+            "motion": "sway",
+            "weight": 1
+          },
+          {
+            "art": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/newyear/decor_snowglobe.png",
+            "scale": 1.6,
+            "motion": "still",
+            "weight": 1
+          },
+          {
+            "art": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/newyear/decor_rocket.png",
+            "scale": 2.0,
+            "motion": "hop",
+            "weight": 2
+          },
+          {
+            "art": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/newyear/decor_pinecones.png",
+            "scale": 1.5,
+            "motion": "still",
+            "weight": 2
+          }
+        ],
+        "home": {
+          "background": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/seasons/newyear/home.jpg",
+          "disc": [
+            0.5,
+            0.57,
+            0.341
+          ],
+          "particles": {
+            "kind": "sparkle",
+            "colors": [
+              "FFD700",
+              "FFF3B0",
+              "E8EEF7",
+              "7FA8FF"
+            ],
+            "rate": 8,
+            "speed": 55,
+            "size": [
+              10,
+              26
+            ],
+            "sway": 22,
+            "rise": true
+          }
+        },
+        "level": {
+          "particles": {
+            "kind": "snow",
+            "colors": [
+              "FFFFFF",
+              "FFF3B0"
+            ],
+            "rate": 4,
+            "speed": 55,
+            "size": [
+              7,
+              16
+            ],
+            "sway": 18
+          },
+          "decorCount": 26,
+          "decorScale": 1.2
+        },
+        "priority": 10,
+        "phases": [
+          {
+            "from": "12-31",
+            "to": "01-01",
+            "home": {
+              "particles": {
+                "kind": "sparkle",
+                "colors": [
+                  "FFD700",
+                  "FFF3B0",
+                  "FF6B6B",
+                  "7FDBFF"
+                ],
+                "rate": 16,
+                "speed": 65,
+                "size": [
+                  14,
+                  36
+                ],
+                "sway": 20,
+                "rise": true
+              }
+            },
+            "level": {
+              "particles": {
+                "kind": "sparkle",
+                "colors": [
+                  "FFD700",
+                  "FFF3B0",
+                  "7FDBFF"
+                ],
+                "rate": 6,
+                "speed": 50,
+                "size": [
+                  8,
+                  20
+                ],
+                "sway": 15,
+                "rise": true
+              }
+            }
+          }
+        ],
+        "linkItems": true,
+        "baskets": {
+          "gold": {
+            "aspect": 0.7578,
+            "opening": [
+              0.5,
+              0.27,
+              0.4,
+              0.15
+            ],
+            "rim": [
+              0.5,
+              0.27,
+              0.47,
+              0.21
+            ]
+          }
+        },
+        "minVersion": "1.0.5"
       }
     ]
   }
