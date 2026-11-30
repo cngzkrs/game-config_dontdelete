@@ -64,7 +64,7 @@
       {
         "id": "christmas",
         "from": "11-25",
-        "to": "01-15",
+        "to": "12-15",
         "priority": 10,
         "name": {
           "en": "Winter Festival",
@@ -80,6 +80,63 @@
           "ru": "Зимний фестиваль",
           "zh-Hans": "冬季庆典",
           "zh-Hant": "冬季慶典"
+        },
+        "minVersion": "1.0.3",
+        "prefetchDays": 10,
+        "badge": false,
+        "art": {
+          "logo": "flutterpath/seasons/christmas/logo_v2.png",
+          "logo_topper": "flutterpath/seasons/christmas/logo_topper_v2.png",
+          "play_button": "flutterpath/seasons/christmas/play_button_v2.png",
+          "caterpillar_hat": "flutterpath/seasons/christmas/caterpillar_hat.png"
+        },
+        "home": {
+          "particles": {
+            "kind": "snow",
+            "colors": [
+              "FFFFFF",
+              "E8F6FF"
+            ],
+            "rate": 14,
+            "speed": 58,
+            "size": [
+              13,
+              32
+            ],
+            "sway": 30
+          }
+        },
+        "layout": {
+          "logo": {
+            "x": 0.06,
+            "y": 0.05,
+            "w": 0.3,
+            "maxH": 1.2,
+            "sway": 5
+          },
+          "hatRot": -16,
+          "hatScale": 1.0
+        }
+      },
+      {
+        "id": "newyear",
+        "from": "12-16",
+        "to": "01-15",
+        "priority": 10,
+        "name": {
+          "en": "New Year Festival",
+          "tr": "Yeni Yıl Festivali",
+          "de": "Neujahrsfest",
+          "es": "Festival de Año Nuevo",
+          "fr": "Festival du Nouvel An",
+          "id": "Festival Tahun Baru",
+          "it": "Festival di Capodanno",
+          "ja": "ニューイヤーフェスティバル",
+          "ko": "새해 축제",
+          "pt": "Festival de Ano Novo",
+          "ru": "Новогодний фестиваль",
+          "zh-Hans": "新年庆典",
+          "zh-Hant": "新年慶典"
         },
         "phases": [
           {
@@ -127,34 +184,35 @@
         "prefetchDays": 10,
         "badge": false,
         "art": {
-          "logo": "flutterpath/seasons/christmas/logo_v2.png",
-          "logo_topper": "flutterpath/seasons/christmas/logo_topper_v2.png",
-          "play_button": "flutterpath/seasons/christmas/play_button_v2.png",
-          "caterpillar_hat": "flutterpath/seasons/christmas/caterpillar_hat.png"
+          "logo_topper": "flutterpath/seasons/newyear/logo_topper.png",
+          "play_button": "flutterpath/seasons/newyear/play_button.png",
+          "caterpillar_hat": "flutterpath/seasons/newyear/caterpillar_hat.png"
         },
         "home": {
           "particles": {
-            "kind": "snow",
+            "kind": "sparkle",
             "colors": [
-              "FFFFFF",
-              "E8F6FF"
+              "FFD700",
+              "FFF3B0",
+              "E8E8F0"
             ],
-            "rate": 14,
-            "speed": 58,
+            "rate": 7,
+            "speed": 45,
             "size": [
-              13,
-              32
+              10,
+              26
             ],
-            "sway": 30
+            "sway": 18,
+            "rise": true
           }
         },
         "layout": {
           "logo": {
-            "x": 0.06,
-            "y": 0.05,
-            "w": 0.3,
-            "maxH": 1.2,
-            "sway": 5
+            "x": 0.2,
+            "y": -0.06,
+            "w": 0.6,
+            "maxH": 0.6,
+            "sway": 3
           },
           "hatRot": -16,
           "hatScale": 1.0
