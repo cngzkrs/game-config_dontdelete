@@ -65,6 +65,7 @@
       },
       {
         "id": "christmas",
+        "notify": true,
         "from": "11-25",
         "to": "12-15",
         "prefetchDays": 10,
@@ -374,6 +375,7 @@
       },
       {
         "id": "newyear",
+        "notify": true,
         "from": "12-16",
         "to": "01-15",
         "prefetchDays": 10,
