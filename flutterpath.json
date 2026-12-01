@@ -116,7 +116,8 @@
           },
           "hatRot": -16,
           "hatScale": 1.0
-        }
+        },
+        "notify": true
       },
       {
         "id": "newyear",
@@ -216,7 +217,8 @@
           },
           "hatRot": -16,
           "hatScale": 1.0
-        }
+        },
+        "notify": true
       }
     ]
   }
