@@ -1,12 +1,13 @@
 # game-config_dontdelete
 
-The public content store for Capsule Pop and Flutter Path (CAGameKit `remoteConfig.url`). The games download these
+The public content store for Capsule Pop, Flutter Path and Blastival (CAGameKit `remoteConfig.url`). The games download these
 files at launch, layer `<game>.json` over their shipped `GameConfig.json` and fetch the pictures a season names.
 
 **Do not delete or rename this repository, and do not move files that released games read.**
 
 - `capsulepop.json` → https://cngzkrs.github.io/game-config_dontdelete/capsulepop.json
 - `flutterpath.json` → https://cngzkrs.github.io/game-config_dontdelete/flutterpath.json
+- `blastival.json` → https://cngzkrs.github.io/game-config_dontdelete/blastival.json (Blastival: Smash & Build)
 - `capsulepop/seasons/<season>/`, `flutterpath/seasons/<season>/`: each game's season pictures
 - `shared/seasons/<season>/`: pictures any game may use
 
