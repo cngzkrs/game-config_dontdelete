@@ -1,0 +1,17 @@
+{
+  "remote": { "timeoutSeconds": 6, "cacheHours": 168 },
+  "appGate": {
+    "maintenance": { "on": false, "message": "", "until": "" },
+    "android": {
+      "minVersion": "",
+      "recommendedVersion": "",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.can.smashpro"
+    },
+    "ios": {
+      "minVersion": "",
+      "recommendedVersion": "",
+      "storeUrl": "https://apps.apple.com/app/id6839810446"
+    }
+  },
+  "experiments": { "items": [] }
+}
