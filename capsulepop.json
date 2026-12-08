@@ -674,5 +674,19 @@
         "minVersion": "1.0.5"
       }
     ]
+  },
+  "ads": {
+    "interstitial": {
+      "firstStage": 8,
+      "minStages": 1,
+      "minSeconds": 0,
+      "afterRewardedSeconds": 0,
+      "maxPerSession": 1000
+    }
+  },
+  "capsule": {
+    "ads": {
+      "sessionGraceSeconds": 0
+    }
   }
 }
