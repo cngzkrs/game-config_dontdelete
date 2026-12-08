@@ -221,5 +221,20 @@
         "notify": true
       }
     ]
+  },
+  "ads": {
+    "interstitial": {
+      "firstStage": 4,
+      "minStages": 1,
+      "minSeconds": 0,
+      "afterRewardedSeconds": 0,
+      "maxPerSession": 9999,
+      "blockedModes": [
+        "daily"
+      ]
+    }
+  },
+  "experiments": {
+    "items": []
   }
 }
