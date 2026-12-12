@@ -219,6 +219,48 @@
           "hatScale": 1.0
         },
         "notify": true
+      },
+      {
+        "id": "paskalya",
+        "calendar": "easter",
+        "days": 4,
+        "offset": -2,
+        "priority": 13,
+        "name": {
+          "en": "Spring Eggs",
+          "tr": "Bahar Yumurtaları",
+          "de": "Frühlingseier",
+          "es": "Huevos de primavera",
+          "fr": "Œufs de printemps",
+          "id": "Telur Musim Semi",
+          "it": "Uova di primavera",
+          "ja": "春のたまご",
+          "ko": "봄 달걀",
+          "pt": "Ovos de primavera",
+          "ru": "Весенние яйца",
+          "zh-Hans": "春日彩蛋",
+          "zh-Hant": "春日彩蛋"
+        },
+        "minVersion": "1.0.3",
+        "prefetchDays": 10,
+        "badge": false,
+        "art": {
+          "logo_topper": "flutterpath/seasons/paskalya/logo_topper.png",
+          "play_button": "flutterpath/seasons/paskalya/play_button.png",
+          "caterpillar_hat": "flutterpath/seasons/paskalya/caterpillar_hat.png"
+        },
+        "layout": {
+          "logo": {
+            "x": 0.76,
+            "y": 0.7,
+            "w": 0.24,
+            "maxH": 1.1,
+            "sway": 7
+          },
+          "hatRot": -16,
+          "hatScale": 1.0
+        },
+        "notify": true
       }
     ]
   },
