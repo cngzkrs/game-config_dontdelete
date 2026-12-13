@@ -688,5 +688,41 @@
     "ads": {
       "sessionGraceSeconds": 0
     }
+  },
+  "experiments": {
+    "items": [
+      {
+        "id": "difficulty_v2",
+        "start": "2026-12-13T00:00:00Z",
+        "end": "2027-01-31T00:00:00Z",
+        "variants": [
+          {
+            "id": "control",
+            "weight": 50
+          },
+          {
+            "id": "saw",
+            "weight": 50,
+            "config": {
+              "capsule": {
+                "levels": {
+                  "version": 1,
+                  "url": "https://cngzkrs.github.io/game-config_dontdelete/capsulepop/levels/levels_v1.json",
+                  "sha256": "565a88eba2876af6bde10a761ebdeefffac34325f66fc967b59e4892914efe30",
+                  "from": 8,
+                  "to": 200
+                },
+                "lives": {
+                  "unlockLevel": 15
+                },
+                "difficulty": {
+                  "adaptive": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    ]
   }
 }
